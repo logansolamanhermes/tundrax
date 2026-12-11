@@ -1,6 +1,6 @@
 ---
 title: Logo & The Horizon-Line Icon Portal
-updated: v1.0
+updated: v1.4
 file: 02-logo-horizon.md
 ---
 # LOGO & THE HORIZON-LINE ICON PORTAL
