@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#E2E8F0"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EA580C">FIG 03.2 — HORIZON TABLE · SPECIMEN</text>
+<line x1="120" y1="170" x2="1480" y2="170" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="170" x2="420" y2="170" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="156" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 01 · MERINO 210 GSM · TENCEL 40%</text>
+<line x1="120" y1="278" x2="1480" y2="278" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="278" x2="420" y2="278" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="264" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 02 · MERINO 210 GSM · TENCEL 40%</text>
+<line x1="120" y1="386" x2="1480" y2="386" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="386" x2="420" y2="386" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 03 · MERINO 210 GSM · TENCEL 40%</text>
+<line x1="120" y1="494" x2="1480" y2="494" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="494" x2="420" y2="494" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="480" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 04 · MERINO 210 GSM · TENCEL 40%</text>
+<line x1="120" y1="602" x2="1480" y2="602" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="602" x2="420" y2="602" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="588" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 05 · MERINO 210 GSM · TENCEL 40%</text>
+<line x1="120" y1="710" x2="1480" y2="710" stroke="#1E293B" stroke-width="1" opacity="0.25"/>
+<line x1="120" y1="710" x2="420" y2="710" stroke="#EA580C" stroke-width="3"/>
+<text x="120" y="696" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">ROW 06 · MERINO 210 GSM · TENCEL 40%</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3C4A63" text-anchor="start" font-weight="400">0.5 PT HORIZON RULES · RUST LEADER BARS · TABLES BEHIND TYPE</text>
+<circle cx="800" cy="300" r="90" fill="#E2E8F0" stroke="#1E293B" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="757" y1="309" x2="843" y2="309" stroke="#1E293B" stroke-width="6"/><line x1="778" y1="275" x2="822" y2="275" stroke="#EA580C" stroke-width="6"/><circle cx="800" cy="309" r="6" fill="#EA580C"/>
+<text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1E293B" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 HORIZON-LENGTH</text>
+</svg>
